@@ -48,7 +48,7 @@ On the Apply_pr session, insert a return character (press Intro) to skip the cur
 Either the connection was lost or you, as a user, killed it on your PC the remote session will be kept.
 Also if the session was lost unexpectedly it won't be maked as Failed or Deployed on GitHub.
 
-For a correct usage of deploy marks on github, it'd be great to mark as Failed or Deployed using [status_pr]()
+For a correct usage of deploy marks on github, it'd be great to mark as Failed or Deployed using [status_pr](https://github.com/gisce/apply_pr/wiki/Mark-deploy-status)
 
 Also remember to enter the affected server (via ssh) and abort the current am session (initiated with apply_pr, but never closed)
 
