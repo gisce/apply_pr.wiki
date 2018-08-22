@@ -1,7 +1,7 @@
 ## USAGE
 
 ```bash
-Usage: check_prs_status [OPTIONS]
+Usage: check_prs [OPTIONS]
 
 Options:
   --prs TEXT         List of pull request separated by space (by default)
