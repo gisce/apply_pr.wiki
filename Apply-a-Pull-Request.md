@@ -1,7 +1,7 @@
 ## Usage
 ```bash
-$> apply_pr --help
-Usage: apply_pr [OPTIONS]
+$> deploy --help
+Usage: deploy [OPTIONS]
 
 Options:
   --pr TEXT              Pull request to apply  [required]
@@ -14,7 +14,7 @@ Options:
   --src TEXT             Remote src path  [default: /home/erp/src]
   --help                 Show this message and exit.
 
-$> apply_pr --pr <pr_number> --host ssh://<user>@<hostname>
+$> deploy --pr <pr_number> --host ssh://<user>@<hostname>
 ```
 
 ### Manual Resolve
