@@ -1,7 +1,7 @@
 ## USAGE
 ```bash
-$> status --help
-Usage: status [OPTIONS]
+$> status_pr --help
+Usage: status_pr [OPTIONS]
 
 Options:
   --deploy-id TEXT                Deploy id to mark
