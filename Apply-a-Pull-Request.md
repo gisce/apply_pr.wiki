@@ -1,6 +1,6 @@
 ## Usage
 ```bash
-$> deploy --help
+$> sastre deploy --help
 Usage: deploy [OPTIONS]
 
 Options:
@@ -14,7 +14,7 @@ Options:
   --src TEXT             Remote src path  [default: /home/erp/src]
   --help                 Show this message and exit.
 
-$> deploy --pr <pr_number> --host ssh://<user>@<hostname>
+$> sastre deploy --pr <pr_number> --host ssh://<user>@<hostname>
 ```
 
 ### Manual Resolve
