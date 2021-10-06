@@ -1,9 +1,16 @@
-From `Settings` go to `Developer Settings` and, under `Personal access tokens`, click on `Generate new token`.
+From `Settings` in Github go to `Developer Settings` and, under `Personal access tokens`, click on `Generate new token`.
 
 - Select `No expiration`.
-- Choose a name for the token and ensure you have marked the following rights:
-
-file:///home/david/Im%C3%A1genes/Captura%20de%20pantalla%20de%202021-10-06%2010-23-30.png
+- Choose a name for the token and ensure you have marked the following rights (and their subcategories):
+    - **repo**
+    - **workflow**
+    - **admin:org**
+    - **admin:public_key**
+    - **admin:repo_hook**
+    - **gist**
+    - **notifications**
+    - **user**
+    - **delete_repo**
 
 - Generate the token.
 
